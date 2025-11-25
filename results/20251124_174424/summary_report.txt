@@ -1,0 +1,32 @@
+======================================================================
+  GPU POWER-LIMITING BENCHMARKS - SUMMARY REPORT
+======================================================================
+
+KEY FINDINGS:
+----------------------------------------------------------------------
+
+GEMM Optimal Configuration:
+  Power Cap: 200W
+  Precision: FP16
+  Efficiency: 1.062 (metric/watt)
+  Performance: 69.26 
+  Average Power: 65.2W
+
+ResNet50 Optimal Configuration:
+  Power Cap: 150W
+  Precision: FP16
+  Efficiency: 19.843 (metric/watt)
+  Performance: 2202.51 
+  Average Power: 111.0W
+
+
+PRECISION IMPACT (at 200W, Batch 32):
+----------------------------------------------------------------------
+
+GEMM:
+  FP16 vs FP32 Speedup: 3.22x
+
+ResNet50:
+  FP16 vs FP32 Speedup: 2.31x
+
+======================================================================
